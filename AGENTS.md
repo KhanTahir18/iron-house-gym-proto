@@ -4,7 +4,7 @@
 `docs/PROJECT_BRIEF.md`, then the requirements, constraints, architecture and open questions in `docs/`.
 
 ## Approval gate
-- Write no application code until the Product Owner approves the design proposal. The plan and architecture are approved.
+- Write no application code until the Product Owner has reviewed `docs/planning/IMPLEMENTATION_PLAN.md`. The design, development plan and architecture are approved. Work through `docs/planning/TASKS.md`.
 - "Proposed" means not approved. "TBD" means unknown.
 
 ## Scope
