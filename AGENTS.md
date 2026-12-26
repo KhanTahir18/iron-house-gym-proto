@@ -13,7 +13,7 @@
 - Essential features come before polish.
 
 ## Stack (do not change)
-- React with Vite; HTML and basic CSS; JavaScript (proposed, see A1).
+- React with Vite; HTML and basic CSS; JavaScript.
 - Node.js and Express only where backend work is necessary.
 - Free hosting only. No paid APIs or services.
 

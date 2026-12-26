@@ -1,6 +1,6 @@
 # One-day development plan (Proposed, about 8 working hours)
 
-Before the day: answer Q6 and Q13, create the hosting and email accounts, and gather whatever content is ready.
+Before the day: provide the recipient email address, create the hosting and email accounts, and gather whatever content is ready.
 
 | Time | Work | Done when |
 |------|------|-----------|

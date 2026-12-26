@@ -12,7 +12,7 @@
 - Render free web services sleep after 15 minutes idle and take about a minute to wake.
 - They block SMTP ports 25, 465 and 587, so email must go through an HTTPS API.
 - Their local files are lost on restart, so enquiries cannot be saved to disk.
-- Render says not to use free instances for production. Accepting this is a decision (Q13).
+- Render says not to use free instances for production. The Product Owner accepted this (Q13).
 - Render static sites are free and are a separate service type from web services.
 - Vercel's free Hobby plan is non-commercial only, so it does not suit a gym's website.
 - A custom domain normally costs money; assume the host's free subdomain.

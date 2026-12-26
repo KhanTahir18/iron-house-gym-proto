@@ -1,12 +1,14 @@
 # Open questions and assumptions
 
-## Blocking: needed before the build starts
-| ID | Question |
+## Decided (Product Owner, 26 Dec 2026)
+| ID | Decision |
 |----|----------|
-| Q6 | Where should enquiries go, and may we use a free-tier email API (proposed: Resend)? |
-| Q13 | Do you accept free-hosting limits, including a wait of about a minute on the first enquiry after idle time? |
+| Q6 | Each form submission is emailed to the gym. An email service such as Resend may be used. |
+| Q13 | Free-hosting limits are accepted. |
 
-## Needed before launch (placeholders can be used while building)
+The recipient address is still needed for configuration before live delivery can be tested.
+
+## Needed before launch (use placeholders for now; directions to follow)
 | ID | Question |
 |----|----------|
 | Q1 | Introduction text. What does "hybrid gym" mean for IRON HOUSE? |
@@ -23,7 +25,7 @@
 | Q14 | Who owns the hosting, email and repository accounts? |
 | Q15 | Resolved: the repository is KhanTahir18/iron-house-gym-proto. It held only a short README when checked on 26 Dec 2026. |
 
-## Assumptions (not approved until you say so)
+## Assumptions (approved 26 Dec 2026)
 | ID | Assumption |
 |----|------------|
 | A1 | JavaScript, not TypeScript. |

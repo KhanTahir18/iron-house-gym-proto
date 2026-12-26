@@ -14,5 +14,5 @@ Status: Draft. All are Must unless noted. Acceptance criteria are proposed.
 | FR-09 | Contact details | Approved phone/email shown |
 | FR-10 | Enquiry form | Fields per Q9 (proposed: name, email or phone, message); labelled |
 | FR-11 | Form validation | Invalid input is rejected with a clear message, on client and server |
-| FR-12 | Enquiry delivery | A valid enquiry reaches the approved recipient |
+| FR-12 | Enquiry delivery | A valid enquiry is emailed to the gym's approved address |
 | FR-13 | Form feedback | Shows sending, success and failure states; input is kept on failure; failure shows another way to contact |
