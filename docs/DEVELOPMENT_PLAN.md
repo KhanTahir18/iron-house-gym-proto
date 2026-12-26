@@ -1,4 +1,6 @@
-# One-day development plan (Proposed, about 8 working hours)
+# One-day development plan (Approved 26 Dec 2026, about 8 working hours)
+
+Design gate: a design proposal must be approved before the website is implemented.
 
 Before the day: provide the recipient email address, create the hosting and email accounts, and gather whatever content is ready.
 

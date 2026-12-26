@@ -1,4 +1,4 @@
-# Recommended architecture (Proposed)
+# Architecture (Approved 26 Dec 2026)
 
 ```
 Browser
