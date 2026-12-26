@@ -1,5 +1,5 @@
 # Implementation plan
-Status: awaiting Product Owner review. No application code until then.
+Status: approved by the Product Owner on 26 Dec 2026, including P1-P5.
 
 ## Approved design (26 Dec 2026)
 The "IRON HOUSE Design Proposal" canvas: https://claude.ai/code/artifact/4e9052da-2933-4471-867b-ae314d9415a0
@@ -51,7 +51,7 @@ Environment variables: `RESEND_API_KEY`, `ENQUIRY_TO`, `ENQUIRY_FROM`, `ALLOWED_
 Frontend (T01-T08), backend (T09-T11), connection and release (T12-T15). See `TASKS.md`.
 This replaces "deploy empty versions first" in the development plan with frontend first, as directed.
 
-## Proposed choices (approve or change)
+## Choices (P1-P5 approved; P6 is an implementation detail)
 | ID | Proposal |
 |----|----------|
 | P1 | Form limits: name 1-80, email or phone 5-120, message 1-1000 characters; all required |
